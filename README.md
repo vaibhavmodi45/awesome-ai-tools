@@ -122,6 +122,7 @@ AI tooling moves fast — new entrants monthly, and some tools (Tome's AI slides
 - [Upscayl](https://www.upscayl.org) 🆓 `Free` 🔓 `Open Source` - Free, open-source AI image upscaler that runs locally on your own GPU.
 - [Magnific AI](https://magnific.ai) 💳 `Paid` - High-end AI upscaler and detail-enhancer, popular with photographers and designers for print-ready output.
 - [Clipdrop](https://clipdrop.co) 🟢 `Freemium` - Suite of quick single-purpose image tools (relight, cleanup, uncrop, background removal) from Stability AI.
+- [Klarviz](https://klarviz.app) `Freemium` - Photo-to-redesign AI for rooms, kitchens, and garden spaces — upload a photo of your existing space, describe a renovation or design change (new paint, flooring, landscaping), and preview a photorealistic result.
 
 ## AI Video Generation
 
