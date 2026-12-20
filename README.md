@@ -228,6 +228,7 @@ AI tooling moves fast — new entrants monthly, and some tools (Tome's AI slides
 - [Fireflies.ai](https://fireflies.ai) 🟢 `Freemium` - Broadest integration coverage (CRMs, project tools) and strong multilingual transcription across 60+ languages.
 - [Fathom](https://fathom.video) 🆓 `Free` - The most generous free tier in the category — unlimited recording and transcription for individual Zoom users.
 - [Granola](https://www.granola.ai) 🟢 `Freemium` - Bot-free meeting notes that capture system audio locally on your Mac, useful when a visible bot would change the conversation.
+- [ReMynd](https://remyndai.com) 🟢 `Freemium` - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [tl;dv](https://tldv.io) 🟢 `Freemium` - Strong for searchable meeting archives, clip-sharing, and customer research workflows.
 - [Grain](https://grain.com) 🟢 `Freemium` - Turns meetings into reusable knowledge assets and shareable highlight clips, popular with sales and customer-research teams.
 - [Read AI](https://www.read.ai) 🟢 `Freemium` - Links meeting content to related emails and messages, building a cross-channel knowledge graph rather than a standalone transcript.
