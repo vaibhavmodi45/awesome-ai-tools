@@ -129,6 +129,7 @@ AI tooling moves fast — new entrants monthly, and some tools (Tome's AI slides
 - [Google Veo (via Flow)](https://labs.google/flow) 🟢 `Freemium` - Frequently rated the top overall model for cinematic quality and native audio generation.
 - [Kling AI](https://klingai.com) 🟢 `Freemium` - Best-in-class for photorealistic human characters, natural motion, and multi-shot continuity.
 - [Pika](https://pika.art) 🟢 `Freemium` - Fast, budget-friendly, and social-first, with signature effects like Pikaffects and Pikaswaps for short-form content.
+- [LobbyClip](https://www.lobbyclip.com/) 🎁 `Trial/Credits` - Turns two photos of friends, couples or pets into short duo clips, with paid video generation and separate free photo-layout PNG downloads.
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) 🟢 `Freemium` - Fast, cinematic image-to-video generation, good for rapid concept iteration.
 - [HeyGen](https://www.heygen.com) 🟢 `Freemium` - Leading AI avatar and video-translation platform for corporate training, localization, and talking-head marketing videos.
 - [Synthesia](https://www.synthesia.io) 🟢 `Freemium` - Enterprise-grade avatar video platform widely used for training and internal communications at scale.
