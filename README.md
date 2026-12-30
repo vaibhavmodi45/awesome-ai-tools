@@ -71,6 +71,8 @@ AI tooling moves fast — new entrants monthly, and some tools (Tome's AI slides
 - [Character.AI](https://character.ai) 🟢 `Freemium` - Persona-based conversational AI platform for roleplay, companionship, and custom chatbot characters.
 - [Pi (Inflection AI)](https://pi.ai) 🆓 `Free` - Conversational assistant tuned for supportive, personal-feeling dialogue rather than task completion.
 
+- [Seb AI](https://sebaioffical.lovable.app) 🟢 `Freemium` - Free AI chat with no sign-up, offering free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4/S4.1, and an API with tools and reasoning supported; all models trained by Seb AI Inc.
+
 ## AI Coding Assistants & Agentic Dev Tools
 
 - [GitHub Copilot](https://github.com/features/copilot) 🟢 `Freemium` - The most widely adopted inline coding assistant, free for verified students via the GitHub Student Developer Pack, with an Agent Mode for multi-file tasks.
